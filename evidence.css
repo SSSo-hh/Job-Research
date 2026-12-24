@@ -2,6 +2,7 @@
 nav.top{position:static;border-bottom:1px solid var(--ln);background:var(--bg)}
 nav.top div{max-width:1500px;margin:auto;padding:0 max(3vw,16px);display:flex;gap:4px 24px;overflow-x:auto}
 nav.top a{flex:none;padding:12px 0;text-decoration:none;font-weight:500;color:inherit}nav.top a:hover{text-decoration:underline}
+.intro{max-width:1500px;margin:auto;padding:10px max(3vw,16px) 12px;font-size:14px;line-height:1.55;color:var(--mut)}
 nav.top a[aria-current]{box-shadow:inset 0 -3px var(--ink)}
 #tt td:first-child label{padding-right:44px}#tt td:first-child{position:sticky}
 #tt .evb{position:absolute;right:0;top:50%;transform:translateY(-50%);min-height:32px;padding:2px 8px;font-size:12.5px;font-weight:400;border:0;background:none;color:var(--mut);text-decoration:underline;text-underline-offset:3px}
